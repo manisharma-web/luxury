@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Luxury Cake Parlour</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"> LUXURY <span>&amp; PARLOUE</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="orders.html">All Cakes</a>
+      <a href="orders.html#contact-customer">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" onclick="toggleCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
+      <a href="orders.html" class="btn-main">All Cakes 🎂</a>
+    </div>
+  </header>
+
+  <section class="scroll-hero" id="scrollHero">
+    <div class="sticky-frame">
+      <video id="scrubVideo" src="VID_20270101_041329_122.mp4" muted playsinline preload="auto"></video>
+      <div class="soft-light-overlay"></div>
+
+      <div class="hero-stage active" id="stage1">
+        <span class="pill-tag">01 • SCROLL TO POUR</span>
+        <h1>Indulge in Pure Decadence</h1>
+        <p>Slowly scroll down to watch silky chocolate pour and fresh strawberries burst into frame.</p>
+        <a href="#collections" class="btn-gold">Explore Collections ↓</a>
+      </div>
+
+      <div class="hero-stage" id="stage2">
+        <span class="pill-tag">02 • LUXE, PHOTO &amp; COMBOS</span>
+        <h1>The New Standard in Dessert</h1>
+        <p>Click any collection below to open all its freshly baked varieties.</p>
+        <a href="orders.html" class="btn-gold">View All Cakes →</a>
+      </div>
+
+      <div class="scroll-cue">↓ Scroll Slowly to Pour Chocolate ↓</div>
+    </div>
+  </section>
+  <section class="featured-area" id="collections">
+    <div class="heading-box">
+      <h2>Explore Our 4 Cake Collections</h2>
+      <p>Click on any collection below to open only its varieties and prices</p>
+    </div>
+
+    <div class="four-grid">
+      <a href="orders.html?cat=luxe" class="collection-card">
+        <div class="photo-slot"><img src="luxe3.jpg" alt="" /></div>
+        <div class="card-details">
+          <span class="badge-gold">Premium Tier</span>
+          <h3>Luxe Cakes</h3>
+          <p>Designer gold-leaf, macaron &amp; exotic Belgian truffle creations.</p>
+          <div class="bottom-bar"><span class="view-link">Open Luxe Varieties →</span></div>
+        </div>
+      </a>
+
+      <a href="orders.html?cat=chocolate" class="collection-card">
+        <div class="photo-slot"><img src="coco4.jpg" alt="" /></div>
+        <div class="card-details">
+          <span class="badge-red">Bestseller</span>
+          <h3>Chocolate Cake</h3>
+          <p>Dark ganache, Ferrero crunch, KitKat overload &amp; truffle cakes.</p>
+          <div class="bottom-bar"><span class="view-link">Open Chocolate Varieties →</span></div>
+        </div>
+      </a>
+
+      <a href="orders.html?cat=photo" class="collection-card">
+        <div class="photo-slot"><img src="photo1.jpg" alt="" /></div>
+        <div class="card-details">
+          <span class="badge-gold">Custom Print</span>
+          <h3>Photo Cake</h3>
+          <p>Birthday, anniversary heart &amp; kids cartoon edible photo prints.</p>
+          <div class="bottom-bar"><span class="view-link">Open Photo Cake Varieties →</span></div>
+        </div>
+      </a>
+
+      <a href="orders.html?cat=combos" class="collection-card">
+        <div class="photo-slot"><img src="combo2.jpg" alt="" /></div>
+        <div class="card-details">
+          <span class="badge-red">Party Packs</span>
+          <h3>Cake Combos</h3>
+          <p>Fresh cakes paired with red roses, candles, chocolates &amp; cards.</p>
+          <div class="bottom-bar"><span class="view-link">Open Combo Varieties →</span></div>
+        </div>
+      </a>
+    </div>
+
+    <div class="next-page-box">
+      <h3>Want to See All Varieties Together?</h3>
+      <p>Filter by flavour, sort by price, add to cart, or contact us for custom orders.</p>
+      <a href="orders.html" class="btn-gold">Go to All Cakes &amp; Orders →</a>
+    </div>
+  </section>
+
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Cake Cart 🛒</h3>
+      <button class="close-cart" onclick="toggleCart()">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Total Amount:</span><strong id="cartTotal">₹0</strong></div>
+      <button class="btn-gold" style="width:100%;" onclick="checkoutWhatsApp()">Order Cart on WhatsApp →</button>
+    </div>
+  </div>
+
+  <footer>
+    <!-- शेफ के चलने का रास्ता -->
+<div class="chef-walk-track" id="footerAnimTrack">
+  <img src="image_bccfb121.png" alt="Walking Chef" class="walking-chef-img" id="walkingChef">
+</div>
+<footer class="luxury-footer">
+  <div class="footer-container">
+    <!-- Column 1: Brand & Quality Promise -->
+    <div class="footer-col">
+      <h3 class="footer-logo">LUXURY & PARLOUR</h3>
+      <p class="footer-tagline">
+        Freshly baked, 100% eggless, and hygienic gourmet cakes crafted to make every celebration unforgettable.
+      </p>
+      <div class="trust-badges">
+        <span>✨ 100% Eggless</span>
+        <span>🚚 Same-Day Delivery</span>
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Navigation -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="orders.html">All Cakes</a></li>
+        <li><a href="#contact-customer">Custom Cake Order</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Contact & Hours -->
+    <div class="footer-col">
+      <h4>Visit & Contact</h4>
+      <p>📍 Fresh Bakery Studio, Main Market</p>
+      <p>📞 +91 98765 43210</p>
+      <p>⏰ 9:00 AM – 11:00 PM (Daily)</p>
+    </div>
+  </div>
+
+  <!-- Bottom Copyright Bar -->
+  <div class="footer-bottom">
+    <p>© 2027 LUXURY & PARLOUR • Crafted with ❤️ for Sweet Celebrations</p>
+  </div>
+</footer>
+
+    
+  <script src="script.js"></script>
+</body>
+</html>
+                  

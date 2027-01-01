@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Dashboard — Add &amp; Manage Cakes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Clean Navbar -->
+  <header class="navbar">
+    <div class="logo">LUXURY &amp; <span>PARLOUR</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="orders.html">← Back to Cake Menu</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="remove-btn" style="padding:9px 16px; font-weight:600;" onclick="logoutOwnerPage()">Logout &amp; Lock 🔒</button>
+    </div>
+  </header>
+
+  <!-- Next Page Main Owner Form Area -->
+  <section style="padding: 110px 6% 60px; max-width: 750px; margin: 0 auto;">
+    <div style="background:#FFFFFF; padding:32px; border-radius:24px; box-shadow:0 15px 35px rgba(62,33,20,0.1);">
+      <span class="badge-gold">OWNER ADMIN PAGE</span>
+      <h2 style="font-family:Georgia, serif; font-size:2rem; margin:8px 0 6px;">🎂 Add New Cake / Category</h2>
+      <p style="color:#6B5347; margin-bottom:24px;">Fill the details below to add a new cake directly to your live menu.</p>
+
+      <form onsubmit="saveCakeFromOwnerPage(event)" style="display:flex; flex-direction:column; gap:14px;">
+        <div>
+          <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:5px;">Cake Name</label>
+          <input type="text" id="newCakeName" placeholder="e.g. Mango Velvet Delight" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #DFD2C5;" />
+        </div>
+
+        <div>
+          <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:5px;">Category (luxe, chocolate, photo, combos, ya koi naya naam)</label>
+          <input type="text" id="newCakeCat" placeholder="e.g. chocolate" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #DFD2C5;" />
+        </div>
+
+        <div>
+          <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:5px;">500g Price (₹)</label>
+          <input type="number" id="newCakePrice" placeholder="e.g. 750" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #DFD2C5;" />
+        </div>
+
+        <div>
+          <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:5px;">Photo File Name</label>
+          <input type="text" id="newCakeImg" placeholder="e.g. chocolate.jpg" required style="width:100%; padding:12px; border-radius:10px; border:1px solid #DFD2C5;" />
+        </div>
+
+        <div style="display:flex; gap:12px; margin-top:10px; flex-wrap:wrap;">
+          <button type="submit" class="btn-gold" style="flex:1; text-align:center;">Save Cake &amp; Go to Menu ✓</button>
+          <a href="orders.html" class="btn-main" style="text-align:center;">View Menu →</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- Owner Added Cakes List (Delete karne ke liye) -->
+    <div style="margin-top:40px; background:#FFFFFF; padding:28px; border-radius:24px; box-shadow:0 12px 30px rgba(62,33,20,0.08);">
+      <h3 style="font-family:Georgia, serif; font-size:1.5rem; margin-bottom:16px;">Manage Your Added Cakes (Delete)</h3>
+      <div id="ownerManageList"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
