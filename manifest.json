@@ -1,0 +1,20 @@
+{
+  "name": "Amul Parlour",
+  "short_name": "AMUL",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "coco4.jpg",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "coco4.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

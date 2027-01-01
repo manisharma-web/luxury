@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title> Luxury Cake Parlour</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+
 </head>
 <body>
 
@@ -157,6 +159,16 @@
 
     
   <script src="script.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js")
+        .then(() => console.log("App ready!"))
+        .catch((err) => console.log("Error:", err));
+    });
+  }
+</script>
+
 </body>
 </html>
                   
